@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c0163804-0366-4272-902a-9c6ea34e071f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/ERICK GRANADOS.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio 03 Estructuras de Control/Bucles.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio 03 Estructuras de Control/EstructurasDecision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio 03 Estructuras de Control/MenuInteractivo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 1 HOLA-MUNDO/ArtePalabras.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 1 HOLA-MUNDO/HolaMundo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 1 HOLA-MUNDO/InformacionCompleta.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 1 HOLA-MUNDO/MiPresentacion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 1 HOLA-MUNDO/MiPrimerPrograma.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 2  VARIABLES/Calculadora.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 2  VARIABLES/ConservaciondeTemperatura.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicios 2  VARIABLES/Variables.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana-00.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/untitled/untitled.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package-info" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="35A0r2QhaA6lLfeOk0fI2Ed7UwI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ArtePalabras.executor": "Run",
+    "Application.Bucles.executor": "Run",
+    "Application.Calculadora.executor": "Run",
+    "Application.EstructurasDecision.executor": "Run",
+    "Application.HolaMundo.executor": "Run",
+    "Application.InfoCompleta.executor": "Run",
+    "Application.MEstructurasDecision.executor": "Run",
+    "Application.MenuInteractivo.executor": "Run",
+    "Application.MiPresentacion.executor": "Run",
+    "Application.MiPrimerPrograma.executor": "Run",
+    "Application.Mundo.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/juli1/OneDrive/Desktop/SENA JULIAN 2025/SEGUNDO TRIMESTRE/ERICK GRANADOS/Semana-00",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\juli1\OneDrive\Desktop\SENA JULIAN 2025\SEGUNDO TRIMESTRE\ERICK GRANADOS\Semana-00\Ejercicios 2  VARIABLES" />
+      <recent name="C:\Users\juli1\OneDrive\Desktop\SENA JULIAN 2025\SEGUNDO TRIMESTRE\ERICK GRANADOS\Semana-00\out" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ArtePalabras" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ArtePalabras" />
+      <module name="Semana-00" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MiPresentacion" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="MiPresentacion" />
+      <module name="Semana-00" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ArtePalabras" />
+        <item itemvalue="Application.MiPresentacion" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c0163804-0366-4272-902a-9c6ea34e071f" name="Changes" comment="" />
+      <created>1762537765955</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762537765955</updated>
+    </task>
+    <servers />
+  </component>
+</project>
